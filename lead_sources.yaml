@@ -1,0 +1,12 @@
+# Add/replace sources with URLs you have the right to use.
+# Craigslist supports RSS feeds per search query; use those.
+# For surplus funds: add county pages or PDFs that are publicly published.
+
+craigslist_rss:
+  - name: "CL - Owner financed / seller financing (example)"
+    url: "https://seattle.craigslist.org/search/rea?query=as-is&format=rss"
+
+surplus_sources:
+  - name: "Surplus list (example placeholder)"
+    url: "https://example.gov/surplus.pdf"
+    note: "Replace with real county/court/trustee source URL"
