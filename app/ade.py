@@ -508,8 +508,8 @@ def main():
             print("Missing --lead-id and/or --kind")
             sys.exit(1)
         gen_contract(lead_id, kind)
-    
-   if cmd == "eval":
+     
+if cmd == "eval":
     lead_id = None
     arv = None
     repair = None
