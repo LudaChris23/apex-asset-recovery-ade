@@ -509,12 +509,12 @@ def main():
             sys.exit(1)
         gen_contract(lead_id, kind)
     
-  if cmd == "eval":
-    lead_id = None
-    arv = None
-    repair = None
-    margin = 0.30
-    closing = 0.02
+  #if cmd == "eval":
+    #lead_id = None
+    #arv = None
+    #repair = None
+    #margin = 0.30
+    #closing = 0.02
     for i,a in enumerate(sys.argv):
         if a == "--lead-id" and i+1 < len(sys.argv): lead_id = int(sys.argv[i+1])
         if a == "--arv" and i+1 < len(sys.argv): arv = float(sys.argv[i+1])
