@@ -509,21 +509,21 @@ def main():
             sys.exit(1)
         gen_contract(lead_id, kind)
     
-  #if cmd == "eval":
-    #lead_id = None
-    #arv = None
-    #repair = None
-    #margin = 0.30
-    #closing = 0.02
-    for i,a in enumerate(sys.argv):
-        if a == "--lead-id" and i+1 < len(sys.argv): lead_id = int(sys.argv[i+1])
-        if a == "--arv" and i+1 < len(sys.argv): arv = float(sys.argv[i+1])
-        if a == "--repair" and i+1 < len(sys.argv): repair = float(sys.argv[i+1])
-        if a == "--margin" and i+1 < len(sys.argv): margin = float(sys.argv[i+1])
-        if a == "--closing" and i+1 < len(sys.argv): closing = float(sys.argv[i+1])
-    if lead_id is None or arv is None or repair is None:
-        print("Missing --lead-id, --arv, --repair")
-        sys.exit(1)
+     if cmd == "eval":
+        lead_id = None
+        arv = None
+        repair = None
+        margin = 0.30
+        closing = 0.02
+        for i,a in enumerate(sys.argv):
+            if a == "--lead-id" and i+1 < len(sys.argv): lead_id = int(sys.argv[i+1])
+            if a == "--arv" and i+1 < len(sys.argv): arv = float(sys.argv[i+1])
+            if a == "--repair" and i+1 < len(sys.argv): repair = float(sys.argv[i+1])
+            if a == "--margin" and i+1 < len(sys.argv): margin = float(sys.argv[i+1])
+            if a == "--closing" and i+1 < len(sys.argv): closing = float(sys.argv[i+1])
+        if lead_id is None or arv is None or repair is None:
+            print("Missing --lead-id, --arv, --repair")
+            sys.exit(1)
     mao = calc_offer(arv, repair, desired_margin=margin, closing_costs=closing)
     offer = mao
     score = score_deal(arv, repair, offer=offer)
